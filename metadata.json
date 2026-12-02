@@ -1,0 +1,6 @@
+{
+  "name": "Classroom Digital Twin & IoT Control",
+  "description": "Interactive 3D Classroom Digital Twin with real-time temperature, lighting (Lux), smoke monitoring, MQTT over WSS, and responsive mobile web controller.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
